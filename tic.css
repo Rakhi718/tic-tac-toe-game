@@ -1,0 +1,76 @@
+*{
+    background-color: skyblue;
+    justify-content: center;
+    text-align: center;
+}
+
+.head{
+    font-size: 1cm;
+    color: black;
+    background-color: white;
+    padding: 0.2cm;
+    margin-top: 2cm;
+    border:0.05cm solid black;
+}
+.btn:hover{
+    opacity: 50%;
+}
+.btn{
+    height: 2cm;
+    width: 2cm;
+    border-radius: 1rem;
+    background-color:  rgb(255, 255, 255);
+    font-size: 1cm;
+    vertical-align: top;
+    border: 0.04cm solid black;
+
+}
+
+.boxes{
+    display: grid;
+    grid-template-columns: repeat(3, 2cm);
+    gap: 10px;
+}
+#msg{
+    padding: 0.1cm;
+    font-size: 0.5cm;
+    background-color: rgb(166, 98, 230);
+    border: 0.02cm solid red;
+    color: white;
+    
+}
+
+.game{
+    padding: 2rem;
+   display: flex;
+   justify-content: center;
+   gap: 1.4vmin;
+
+}
+#rst:hover{
+opacity: 60%;
+}
+.hide{
+    visibility: hidden;
+}
+#rst{
+    background-color: black;
+    color: aliceblue;
+    height: 3rem;
+    width: 5rem;
+    font-size: 0.6cm;
+    border: 0.1cm solid white;
+
+}
+.Newgame:hover{
+    opacity: 60%;
+}
+.Newgame{
+    background-color: black;
+    color: aliceblue;
+    height: 3rem;
+    width: 7rem;
+    font-size: 0.6cm;
+    border: 0.1cm solid white;
+    font-size: 1rem;
+}
