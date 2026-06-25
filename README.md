@@ -18,5 +18,6 @@ A simple Tic Tac Toe game built using HTML, CSS, and JavaScript.
 1. Download the project.
 2. Open `index.html` in your browser.
 
-
+## Screenshot
+[Tic Tac Toe Screenshot](images/sc.png)
 
